@@ -1,1 +1,17 @@
 ;aiu;
+
+[Manual100]
+Name = Thor Client PC Botsuz / Manual
+ProductVersion = 1.0.0.0
+URL = https://github.com/kharoon13/Thor-Online-Client/releases/download/manual-v1.0.0/Thor-Client-PC-Manual-1.0.0-Setup.exe
+Size = 73530495
+ReleaseDate = 30/11/2026
+SHA256 = 48477D293CEDA597D91128FE44F90F6C03F73FDA60F79A2F41920C0BF0F8C4C1
+MD5 = 6df079e59bc2d276d8bbb1328ee67d4c
+CommandLine = /exenoui /qn /norestart REBOOT=ReallySuppress
+ServerFileName = Thor-Client-PC-Manual-1.0.0-Setup.exe
+Flags = Critical
+RegistryKey = HKUD\Software\Thor\Thor Online Client Manual\Version
+Version = 1.0.0.0
+AutoCloseApplication = [APPDIR]Thor Client Manual.exe
+AutoCloseApplication1 = [APPDIR]Thor Manual Proxy.exe|;;NoRestart
