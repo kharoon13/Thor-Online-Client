@@ -1,16 +1,28 @@
-# Thor Online Client — PC
+# Thor™ Online Client — PC
+
+## İndir / Download — Windows x64
+
+| Sürüm / Edition | Kurulum / Setup | Yayın sayfası / Release |
+| --- | --- | --- |
+| Botsuz / Manual 1.0.0 — Proxy dahil | [Botsuz kurulumu indir](https://github.com/kharoon13/Thor-Online-Client/releases/download/manual-v1.0.0/Thor-Client-PC-Manual-1.0.0-Setup.exe) | [Manual 1.0.0](https://github.com/kharoon13/Thor-Online-Client/releases/tag/manual-v1.0.0) |
+| Botlu / Bot Edition 1.0.11 | [Botlu kurulumu indir](https://github.com/kharoon13/Thor-Online-Client/releases/download/v1.0.11/Thor-Client-PC-1.0.11-Setup.exe) | [PC 1.0.11](https://github.com/kharoon13/Thor-Online-Client/releases/tag/v1.0.11) |
 
 ## Türkçe
 
-Yeni PC sürümünün indirme ve otomatik güncelleme dağıtımı geçici olarak durduruldu. Lisans doğrulamasının oyun girişinden önce yapılması için yeni sürüm hazırlanıyor. Düzenleme ve kontroller tamamlandıktan sonra yeni kurulum yayımlanacak.
+Botsuz sürüm proxy, kalıcı önbellek ve FPS ayarlarını içerir; bot ve görev otomasyonu içermez. Botlu sürümden ayrı kurulur.
 
-Mevcut kurulumları kullananlar için bir takvim aylık PC lisans paketleri:
+Botlu 1.0.11 üyelik ve lisansı oyun girişinden önce doğrular. İki sürüm ayrı otomatik güncelleme kanallarını kullanır.
 
-- [2 bot / 1 PC — 12,50 USD](https://ko-fi.com/s/a5ee60eb9f)
-- [Toplam 5 bot / en fazla 2 PC — 25 USD](https://ko-fi.com/s/bd19f654e3)
+- [Botsuz — 5 USD / 1 takvim ayı / TEK bilgisayar](https://ko-fi.com/s/7693e0861e)
+- [2 bot / 1 PC — 12,50 USD / 1 takvim ayı](https://ko-fi.com/s/a5ee60eb9f)
+- [Toplam 5 bot / en fazla 2 PC — 25 USD / 1 takvim ayı](https://ko-fi.com/s/bd19f654e3)
+
+Yeni üyeliklerde 7 günlük deneme, hesabın ilk kayıt tarihinden başlar; eski hesaptaki süre yeniden başlamaz. Shop ödemeleri tek seferliktir, otomatik yenileme yoktur. Ko-fi ile aynı e-postayı kullanın; ÖDEMEYİ KONTROL ET düğmesiyle doğrulamayı tamamlayın.
 
 ## English
 
-Downloads and automatic update distribution for the new PC release are temporarily paused. A new version is being prepared to verify the license before game sign-in. The installer will be published after the changes and checks are completed.
+The manual edition includes the proxy, persistent cache and FPS settings, with no bots or task automation. It installs separately from the bot edition. Bot Edition 1.0.11 verifies membership and license before game sign-in. Each edition uses its own automatic update feed.
 
-License packages for existing compatible installations last one calendar month: [2 bots / 1 PC — USD 12.50](https://ko-fi.com/s/a5ee60eb9f), or [5 bots total / up to 2 PCs — USD 25](https://ko-fi.com/s/bd19f654e3).
+Licenses last one calendar month: manual USD 5 for ONE PC; 2 bots/1 PC USD 12.50; 5 bots TOTAL/up to 2 PCs USD 25. The five accounts are shared across both PCs. New memberships receive seven trial days from initial registration; existing trials are not restarted. Shop purchases do not renew automatically. Use the same email as Ko-fi, then CHECK PAYMENT and verify the email code.
+
+Checksums are included with each release. SHA256SUMS.txt dosyası her yayına eklenmiştir.
