@@ -1,17 +1,1 @@
 ;aiu;
-
-[Update1010]
-Name = Thor Online Client
-ProductVersion = 1.0.10.0
-URL = https://github.com/kharoon13/Thor-Online-Client/releases/download/v1.0.10/Thor-Client-PC-1.0.10-Setup.exe
-Size = 80886760
-ReleaseDate = 30/11/2026
-SHA256 = 95BC19BE0E8ECADA6F2F0857920564DBA98A2AFEB85E42D51120B1BA105ADE63
-MD5 = 9aa2256e6227c20f39e21f6e7bca172f
-CommandLine = /exenoui /qn /norestart REBOOT=ReallySuppress
-ServerFileName = Thor-Client-PC-1.0.10-Setup.exe
-Flags = Critical
-RegistryKey = HKUD\Software\Thor\Thor Online Client\Version
-Version = 1.0.10.0
-AutoCloseApplication = [APPDIR]Thor Client.exe
-AutoCloseApplication1 = [APPDIR]DemonProxy.exe|;;NoRestart
