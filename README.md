@@ -7,7 +7,7 @@
 | Sürüm / Edition | Kurulum / Setup | Yayın sayfası / Release |
 | --- | --- | --- |
 | Botsuz / Manual 1.0.2 — Proxy dahil | [Botsuz kurulumu indir](https://github.com/kharoon13/Thor-Online-Client/releases/download/manual-v1.0.2/Thor-Client-PC-Manual-1.0.2-Setup.exe) | [Manual 1.0.2](https://github.com/kharoon13/Thor-Online-Client/releases/tag/manual-v1.0.2) |
-| Botlu / Bot Edition 1.0.19 | [Botlu kurulumu indir](https://github.com/kharoon13/Thor-Online-Client/releases/download/v1.0.19/Thor-Client-PC-1.0.19-Setup.exe) | [PC 1.0.19](https://github.com/kharoon13/Thor-Online-Client/releases/tag/v1.0.19) |
+| Botlu / Bot Edition 1.0.20 | [Botlu kurulumu indir](https://github.com/kharoon13/Thor-Online-Client/releases/download/v1.0.20/Thor-Client-PC-1.0.20-Setup.exe) | [PC 1.0.20](https://github.com/kharoon13/Thor-Online-Client/releases/tag/v1.0.20) |
 
 
 ## Türkçe
@@ -16,7 +16,7 @@
 Botsuz sürüm proxy, kalıcı önbellek ve FPS ayarlarını içerir; bot ve görev otomasyonu içermez. Botlu sürümden ayrı kurulur.
 
 
-Botlu 1.0.19 üyelik ve lisansı oyun girişinden önce doğrular. Etkinlikler sekmesinde istediğiniz ödülleri seçip Görevler → Başlat düğmesine basın; Duraklat/Durdur toplamayı durdurur. İki sürüm ayrı otomatik güncelleme kanallarını kullanır.
+Botlu 1.0.20 üyelik ve lisansı oyun girişinden önce doğrular. Etkinlikler sekmesinde istediğiniz ödülleri seçip Görevler → Başlat düğmesine basın; Duraklat/Durdur toplamayı durdurur. İki sürüm ayrı otomatik güncelleme kanallarını kullanır.
 
 
 - [Botsuz — 5 USD / 1 takvim ayı](https://ko-fi.com/s/7693e0861e)
@@ -32,7 +32,7 @@ Yeni üyeliklerde 7 günlük deneme, hesabın ilk kayıt tarihinden başlar; esk
 ## English
 
 
-The manual edition includes the proxy, persistent cache and FPS settings, with no bots or task automation. It installs separately from the bot edition. Bot Edition 1.0.19 verifies membership and license before game sign-in. Select event rewards in Events, then click Tasks → Start; Pause/Stop stops collection. Each edition uses its own automatic update feed.
+The manual edition includes the proxy, persistent cache and FPS settings, with no bots or task automation. It installs separately from the bot edition. Bot Edition 1.0.20 verifies membership and license before game sign-in. Select event rewards in Events, then click Tasks → Start; Pause/Stop stops collection. Each edition uses its own automatic update feed.
 
 
 Licenses last one calendar month: manual USD 5; 2 registered bot accounts USD 12.50; 5 registered bot accounts TOTAL USD 25. There is no computer-count limit. Bot account/server quotas are shared across all PCs; unregistered game accounts cannot run the bot. New memberships receive seven trial days from initial registration; existing trials are not restarted. Shop purchases do not renew automatically. Use the same email as Ko-fi, then CHECK PAYMENT and verify the email code.
